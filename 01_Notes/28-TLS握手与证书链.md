@@ -32,12 +32,23 @@
 | 3 | Certificate | 证书 | 服务器把证书链发过来 |
 | 4 | Server Key Exchange | 服务端密钥交换 | 用 ECDHE 时发参数 + 签名（RSA 密钥交换时没有这步） |
 | 5 | Server Hello Done | 服务端问候结束 | 表示“我这边 hello 阶段说完了” |
-| 6 | Client Key Exchange | 客户端密钥交换 | 客户端算出 **pre-master secret**，用服务器公钥加密后发过去 |
+| 6 | Client Key Exchange | 客户端密钥交换 | RSA 模式：发“公钥加密后的 pre-master”；ECDHE 模式：发客户端的临时公钥 |
 | 6 | Change Cipher Spec | 切换加密规格 | 通知“下一条开始用协商好的密钥” |
 | 6 | Encrypted Handshake Message | 加密握手消息 | 客户端发 Finished，验证握手没被篡改 |
 | 7 | Encrypted Handshake Message | 加密握手消息 | 服务器也发 Finished，之后进入 **Application Data** |
 
 💬 **记法**：Hello 交换随机数 → 证书验身份 → 换密钥 → 两边各发一次 Finished → 开始传数据。
+
+## 四点五、两种密钥交换（决定有没有前向保密）
+
+| | RSA 密钥交换 | ECDHE 密钥交换 |
+|---|---|---|
+| 会话密钥材料怎么来 | 客户端生成 pre-master，用服务器**公钥加密**发过去 | 双方各生成**临时** DH 密钥对，交换公开参数，各自算出共享密钥 |
+| 服务器长期私钥的作用 | **解密** pre-master | 只用来**签名**临时参数，不参与算密钥 |
+| 录下流量 + 以后拿到私钥 | **能**解出旧会话 | **不能**解出旧会话（前向保密 PFS） |
+| 现在还用吗 | 老配置，逐渐淘汰 | 主流 |
+
+**所以“私钥解密 pre-master”只成立于 RSA 模式；ECDHE 模式里没有这一步。**
 
 ## 五、三个随机数与会话密钥（纠正一个常见说法）
 
@@ -81,6 +92,7 @@
 3. TLS 1.2 握手：Hello → 证书 → 换密钥 → Finished → 应用数据。
 4. 会话密钥 = pre-master + 两个随机数派生，只用于当前会话。
 5. 抓包能看到 server_name 明文，之后全是 Application Data。
+6. RSA 模式没有前向保密；ECDHE 模式才有——这是现在必须用 ECDHE 的原因。
 
 ## 十、学习作用
 
