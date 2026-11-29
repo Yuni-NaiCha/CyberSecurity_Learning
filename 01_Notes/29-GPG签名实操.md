@@ -28,7 +28,9 @@ gpg --detach-sign test.txt
 
 ```
 gpg: Signature made 11/29/26 20:46:32
-gpg:                using EdDSA key A609970CC15270EE3B2DA81223FD5B6701D05E34
+gpg:                using EdDSA key
+                     A609970CC15270EE3B2DA81223FD5B6701D05E34
+（原输出是一行，这里为排版换行）
 ```
 
 ### ③ 验证成功
@@ -95,7 +97,18 @@ gpg: BAD signature from "Yuni-NaiCha ..." [ultimate]
 - 能解释 `Good signature` 与 `BAD signature` 的含义。
 - 能说清签名和哈希、加密的区别。
 
-## 九、关联
+## 十、必须记住的（面试也会问）
+
+1. **签名用私钥，验签用公钥**；签名不隐藏内容。
+2. **签名签的是哈希**：先算哈希，再对哈希签名，所以改一位就失败。
+3. **detached 签名** `.sig` 是独立文件；inline 签名把内容+签名放一个文件。
+4. **Good / BAD / 无公钥** 三种结果的含义。
+5. **密钥 ID 与指纹**：ID 是短标识，指纹才是完整身份；核对指纹防冒充。
+6. **信任模型**：GPG 是“Web of Trust”，不是 CA；自己的钥匙 trust=ultimate。
+7. **私钥保护**：口令 + 离线保存；导出私钥要谨慎。
+8. **常见用途**：签 Git commit/tag、验软件发布包、加密邮件/文件、签名文档。
+
+## 十一、关联
 
 - [27-哈希与密码存储](27-哈希与密码存储.md)
 - [28-TLS握手与证书链](28-TLS握手与证书链.md)
