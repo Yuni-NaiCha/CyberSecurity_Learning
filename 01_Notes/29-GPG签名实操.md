@@ -108,7 +108,24 @@ gpg: BAD signature from "Yuni-NaiCha ..." [ultimate]
 7. **私钥保护**：口令 + 离线保存；导出私钥要谨慎。
 8. **常见用途**：签 Git commit/tag、验软件发布包、加密邮件/文件、签名文档。
 
-## 十一、关联
+## 十一、背不背
+
+**必背 5 条（练两三次就记住）：**
+
+```bash
+gpg --list-keys --fingerprint
+gpg --detach-sign 文件
+gpg --verify 文件.sig 文件
+gpg --armor --export 名字 > pub.asc
+gpg --import pub.asc
+```
+
+**会用就行：** `--quick-generate-key`、`--encrypt`、`--decrypt`
+**不用背：** `--gen-revoke`、`--edit-key`、keyserver、智能卡
+
+**之后在哪会再遇到：** Git 签名提交、软件发布包验签、面试问答。
+
+## 十二、关联
 
 - [27-哈希与密码存储](27-哈希与密码存储.md)
 - [28-TLS握手与证书链](28-TLS握手与证书链.md)
