@@ -100,13 +100,19 @@ mkdir、touch、cat、more、cp、mv、rm、find、grep、管道、重定向、v
 
 **这些等看完对应章节再补，不提前写进“已掌握”。**
 
-## 七、纸质原稿
+## 七、操作记录
+
+**在用户家目录执行 `ls -lah`，观察权限、链接数、属主、大小、时间、隐藏文件：**
+
+![ls -lah 输出](images/34-linuxcmd-op1.png)
+
+## 八、纸质原稿
 
 ![Linux 命令基础纸质笔记 1](images/34-linuxcmd1.JPG)
 
 ![cd / pwd 纸质笔记](images/34-linuxcmd2.JPG)
 
-## 八、关联
+## 九、关联
 
 - [33-Linux目录结构](33-Linux目录结构.md)
 - [04-Linux网络命令实操](04-Linux网络命令实操.md)

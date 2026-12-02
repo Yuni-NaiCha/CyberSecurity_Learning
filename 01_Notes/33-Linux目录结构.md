@@ -73,6 +73,16 @@ mount | grep /dev
 - [34-Linux命令基础](34-Linux命令基础.md)
 - [04-Linux网络命令实操](04-Linux网络命令实操.md)
 
-## 八、纸质原稿
+## 八、操作记录
+
+**在 Ubuntu 里执行 `ls /`，看到根目录下的目录：**
+
+![ls / 根目录输出](images/33-linuxdir-op1.png)
+
+**执行 `cd /etc && ls`，确认这里放的是配置文件：**
+
+![ls /etc 输出](images/33-linuxdir-op2.png)
+
+## 九、纸质原稿
 
 ![Linux 目录结构纸质笔记](images/33-linuxdir1.JPG)
