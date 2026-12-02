@@ -88,31 +88,19 @@ cd -
 ## 五、容易错
 
 - `ls -h` 单独用没意义；`-h` 要跟 `-l` 一起。
-- `-a` 会显示 `.` 和 `..`；不想看它们可以用 `-A`（GNU）。
+- `-a` 会显示 `.` 和 `..`。
 - 选项和路径之间要有空格：`ls -lah /etc`，不是 `ls-lah/etc`。
 - `/d/...` 不是 Linux 的 Windows D 盘；WSL 是 `/mnt/d/...`。
 
-## 六、还没学
 
-```text
-mkdir、touch、cat、more、cp、mv、rm、find、grep、管道、重定向、vi
-```
 
-**这些等看完对应章节再补，不提前写进“已掌握”。**
-
-## 七、操作记录
-
-**在用户家目录执行 `ls -lah`，观察权限、链接数、属主、大小、时间、隐藏文件：**
-
-![ls -lah 输出](images/34-linuxcmd-op1.png)
-
-## 八、纸质原稿
+## 六、纸质原稿
 
 ![Linux 命令基础纸质笔记 1](images/34-linuxcmd1.JPG)
 
 ![cd / pwd 纸质笔记](images/34-linuxcmd2.JPG)
 
-## 九、关联
+## 七、关联
 
 - [33-Linux目录结构](33-Linux目录结构.md)
 - [04-Linux网络命令实操](04-Linux网络命令实操.md)
