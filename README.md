@@ -24,7 +24,6 @@
 #### 📖 总览（不归层，先看这篇）
 - [02-计算机网络概念与体系结构笔记](01_Notes/02-计算机网络概念与体系结构笔记.md)（附纸质笔记）  
   *（计算机网络微课堂：网络的概念，计算机网络性能指标，计算机网络体系结构）*
-
 - [31-分层思维导图](01_Notes/31-分层思维导图.md)（附纸质笔记）  
   *（五层：协议 / PDU / 设备 / 一句话 / 字段；报文→段→包→帧→比特）*
 
@@ -75,8 +74,10 @@
 ### 🐧 三、Linux 系统与网络命令
 - [04-Linux网络命令实操](01_Notes/04-Linux网络命令实操.md)  
   *（ip a, ping, ping -c 5, traceroute, nslookup, curl -v, cat /etc/resolv.conf, systemctl status NetworkManager）*
-- [32-Linux目录结构](01_Notes/32-Linux目录结构.md)  
-  *（第 5 周周一：目录结构 + 七个命令，骨架待填）*
+- [32-Linux基础与虚拟机](01_Notes/32-Linux基础与虚拟机.md)（附纸质笔记）  
+  *（操作系统、Linux 内核与发行版、虚拟机、WSL、图形化与命令行、VirtualBox 快照）*
+- [33-Linux目录结构](01_Notes/33-Linux目录结构.md)  
+  *（第 5 周：目录结构 + 七个基本命令）*
 - [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
   *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
 
