@@ -126,7 +126,6 @@ cwnd = 1        → 重新慢开始
 
 - 三项对照（连接/可靠/有序/速度/场景）→ [18-TCP与UDP对照表](18-TCP与UDP对照表.md)
 - 三次握手、四次挥手的序号规则 → [16-TCP三次握手与四次挥手-理论与实操](16-TCP三次握手与四次挥手-理论与实操.md)
-- 抓包里怎么看重传 → [13-Wireshark双端DNS抓包实操](13-Wireshark双端DNS抓包实操.md)（Wireshark 里的 `[TCP Retransmission]` 就是本节讲的机制）
 
 ---
 
