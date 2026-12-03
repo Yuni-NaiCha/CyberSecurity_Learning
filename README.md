@@ -84,8 +84,8 @@
   *（终端、命令格式、ls -a/-l/-h、cd、pwd；仅收录已学习内容）*
 - [35-Linux基础命令实操](01_Notes/35-Linux基础命令实操.md)（附终端截图）  
   *（pwd、ls -lah、cd /etc、cd .. 的真实输出与观察记录）*
-- [37-Linux命令进阶与路径](01_Notes/37-Linux命令进阶与路径.md)（附纸质笔记）
-  *（mkdir/touch/cat、cp -r、mv、rm、绝对/相对路径、特殊字符、su/exit；rm -rf 高危提醒）*
+- [37-Linux命令进阶与路径](01_Notes/37-Linux命令进阶与路径.md)（附纸质笔记）<br>
+  *（mkdir/touch/cat/more、cp -r、mv、rm、路径、特殊字符、su/exit；rm -rf 高危提醒）*
 - [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
   *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
 
