@@ -94,7 +94,7 @@ ping -n 4 8.8.8.8
 tracert 8.8.8.8
 ```
 
-## 八、Wireshark 抓包记录（2026-12-04）
+## 八、Wireshark 抓包记录
 
 **环境：** Ubuntu 虚拟机（VirtualBox NAT），Wireshark 抓 `enp0s3`，过滤 `icmp`。
 

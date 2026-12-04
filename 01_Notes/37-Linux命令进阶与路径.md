@@ -185,7 +185,7 @@ cd my\ dir
 
 **大白话：** 路径里有空格，就把它当“一整句话”递给 shell，别让它拆开。
 
-## 七、终端练习记录（2026-12-04）
+## 七、终端练习记录
 
 **环境：** Ubuntu 虚拟机，练习目录 `/home/user/practice`。
 
@@ -218,6 +218,10 @@ ls
 - `cp -r demo demo_copy` 后，`demo_copy` 里包含 `x.txt`。
 - `rm -r demo_copy` 后，只剩 `a.txt` 和 `demo`。
 - 一开始把 `demo_copy` 打成 `demo-copy`，报“没有那个文件或目录”；下划线 `_` 和连字符 `-` 不是同一个字符。
+
+**真实终端记录（含一次 `demo-copy` 拼写错误，下一条已纠正）：**
+
+![Linux 命令终端练习记录](images/37-linuxcmd-practice.png)
 
 ## 八、纸质原稿
 
