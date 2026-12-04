@@ -122,7 +122,48 @@ cat test.txt | grep "itcast" | grep "itheima"
 
 ---
 
-## 七、纸质原稿
+## 七、终端实操记录（2026-12-05）
+
+**练习目录：** `~/practice`
+
+```bash
+printf '%s\n' apple banana apple cherry > fruits.txt
+cat fruits.txt
+echo "date" >> fruits.txt
+cat fruits.txt
+wc -l fruits.txt
+grep apple fruits.txt
+grep -n apple fruits.txt
+cat fruits.txt | grep apple
+cat fruits.txt | grep apple | wc -l
+```
+
+**实际输出：**
+
+```
+apple
+banana
+apple
+cherry
+date
+
+wc -l：5 fruits.txt
+grep apple：apple、apple（两行）
+grep -n：1:apple、3:apple
+管道 + grep：两个 apple
+管道 + wc -l：2
+```
+
+**观察：**
+
+- `>` 新建/覆盖文件；`>>` 追加，`date` 被加在最后。
+- `grep` 返回所有匹配行，不是去重；文件里有两个 `apple`，所以输出两行。
+- `grep -n` 显示匹配行号：1 和 3。
+- `|` 把左边输出交给右边；`cat ... | grep ... | wc -l` 最后统计为 2。
+
+![管道与重定向终端实操](images/38-linux-pipe-terminal.png)
+
+## 八、纸质原稿
 
 ![which 命令纸质笔记](images/38-linux-which.JPG)
 
@@ -132,7 +173,7 @@ cat test.txt | grep "itcast" | grep "itheima"
 
 ![管道符纸质笔记](images/38-linux-pipe.JPG)
 
-## 八、关联
+## 九、关联
 
 - [34-Linux命令基础](34-Linux命令基础.md)
 - [35-Linux基础命令实操](35-Linux基础命令实操.md)
