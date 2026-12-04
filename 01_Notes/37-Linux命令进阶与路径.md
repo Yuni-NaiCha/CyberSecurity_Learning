@@ -185,7 +185,41 @@ cd my\ dir
 
 **大白话：** 路径里有空格，就把它当“一整句话”递给 shell，别让它拆开。
 
-## 七、纸质原稿
+## 七、终端练习记录（2026-12-04）
+
+**环境：** Ubuntu 虚拟机，练习目录 `/home/user/practice`。
+
+```bash
+pwd
+# /home/user/practice
+
+mkdir -p demo
+touch a.txt
+cat a.txt
+# 空文件，无输出
+
+cp a.txt a.bak
+mv a.bak b.bak
+rm b.bak
+
+touch demo/x.txt
+cp -r demo demo_copy
+rm -r demo_copy
+
+ls
+# a.txt  demo
+```
+
+**观察：**
+
+- `cp` 成功后，`ls` 里多出 `a.bak`。
+- `mv a.bak b.bak` 不输出；`ls` 里 `a.bak` 消失，出现 `b.bak`。
+- `rm b.bak` 不输出；`ls` 里 `b.bak` 消失。
+- `cp -r demo demo_copy` 后，`demo_copy` 里包含 `x.txt`。
+- `rm -r demo_copy` 后，只剩 `a.txt` 和 `demo`。
+- 一开始把 `demo_copy` 打成 `demo-copy`，报“没有那个文件或目录”；下划线 `_` 和连字符 `-` 不是同一个字符。
+
+## 八、纸质原稿
 
 ![Linux 命令进阶纸质笔记 1](images/37-linuxcmd1.JPG)
 
@@ -199,7 +233,7 @@ cd my\ dir
 
 ![Linux 命令进阶纸质笔记 6](images/37-linuxcmd6.JPG)
 
-## 八、关联
+## 九、关联
 
 - [33-Linux目录结构](33-Linux目录结构.md)
 - [34-Linux命令基础](34-Linux命令基础.md)

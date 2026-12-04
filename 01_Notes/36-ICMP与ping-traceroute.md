@@ -94,7 +94,65 @@ ping -n 4 8.8.8.8
 tracert 8.8.8.8
 ```
 
-## 八、纸质原稿
+## 八、Wireshark 抓包记录（2026-12-04）
+
+**环境：** Ubuntu 虚拟机（VirtualBox NAT），Wireshark 抓 `enp0s3`，过滤 `icmp`。
+
+**命令：**
+
+```bash
+ping -c 4 8.8.8.8
+```
+
+**抓到的包：**
+
+```
+4 次 Echo Request（Type 8）
+4 次 Echo Reply（Type 0）
+源地址：10.0.2.15（VirtualBox NAT 地址，不是真实公网 IP）
+目的地址：8.8.8.8
+```
+
+**Echo Request（Frame 4）：**
+
+```
+Type: 8 (Echo (ping) request)
+Code: 0
+Identifier: 1
+Sequence Number: 1
+```
+
+![ICMP Echo Request Type 8](images/36-icmp-wireshark-request.png)
+
+**Echo Reply（Frame 5）：**
+
+```
+Type: 0 (Echo (ping) reply)
+Code: 0
+Identifier: 1
+Sequence Number: 1
+```
+
+![ICMP Echo Reply Type 0](images/36-icmp-wireshark-reply.png)
+
+**终端结果：**
+
+```
+4 packets transmitted, 4 received, 0% packet loss
+ttl=113
+rtt min/avg/max/mdev = 37.573/37.898/38.329/0.274 ms
+```
+
+**观察：**
+
+- 先 8 后 0，成对出现；4 组请求/应答。
+- 请求和应答的 Identifier、Sequence Number 对应。
+- NAT 下源地址是 `10.0.2.15`（VirtualBox NAT 默认地址，不是真实内网 IP）。
+- 截图里的 MAC 地址已打码，避免把本机/虚拟机硬件标识带进公开仓库。
+- 回包 TTL 113，说明中间经过若干跳（初始 TTL 通常 128 或 64，被路由器递减）。
+- ping 的 RTT 与 Wireshark 时间差可以互相核对。
+
+## 九、纸质原稿
 
 ![ICMP 差错报告纸质笔记](images/36-icmpnote1.JPG)
 
@@ -102,7 +160,7 @@ tracert 8.8.8.8
 
 ![ping/traceroute 纸质笔记](images/36-icmpnote3.JPG)
 
-## 九、关联
+## 十、关联
 
 - [33-Linux目录结构](33-Linux目录结构.md)
 - [34-Linux命令基础](34-Linux命令基础.md)

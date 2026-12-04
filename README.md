@@ -64,8 +64,8 @@
   *（完全纸笔、不用计算器的十道题：地址分类与默认掩码、/24 等分、/20 与 /11 大网段、同网段判断、可用主机数、路由聚合、VLSM 分配；含错题复盘与三条失分规律的自查）*
 - [22-IPv4数据报首部格式](01_Notes/22-IPv4数据报首部格式.md)（附纸质笔记）  
   *（IPv4 首部手写表；含 4000 字节分片计算示例）*
-- [36-ICMP 与 ping/traceroute](01_Notes/36-ICMP与ping-traceroute.md)（附纸质笔记）  
-  *（ICMP 差错/询问报文、ping 的 Echo、traceroute 的 TTL 原理；Windows tracert 与 Linux traceroute 差异）*
+- [36-ICMP 与 ping/traceroute](01_Notes/36-ICMP与ping-traceroute.md)（附纸质笔记 + Wireshark 抓包）  
+  *（ICMP 差错/询问报文、ping 的 Echo、traceroute 的 TTL 原理；Windows tracert 与 Linux traceroute 差异；Type 8/0 抓包核对）*
 
 #### 🔌 网络接口层（数据链路层 + 物理层）
 - [09-集线器与交换机的原理及自学习流程笔记](01_Notes/09-集线器与交换机的原理及自学习流程笔记.md)（附纸质笔记）  
@@ -84,7 +84,7 @@
   *（终端、命令格式、ls -a/-l/-h、cd、pwd；仅收录已学习内容）*
 - [35-Linux基础命令实操](01_Notes/35-Linux基础命令实操.md)（附终端截图）  
   *（pwd、ls -lah、cd /etc、cd .. 的真实输出与观察记录）*
-- [37-Linux命令进阶与路径](01_Notes/37-Linux命令进阶与路径.md)（附纸质笔记）<br>
+- [37-Linux命令进阶与路径](01_Notes/37-Linux命令进阶与路径.md)（附纸质笔记 + 终端练习记录）<br>
   *（mkdir/touch/cat/more、cp -r、mv、rm、路径、特殊字符、su/exit；rm -rf 高危提醒）*
 - [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
   *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
