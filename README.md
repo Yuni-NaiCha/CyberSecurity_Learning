@@ -92,6 +92,8 @@
   *（echo、反引号、> 覆盖/>> 追加、tail -f/-num；含终端实操与纸质原稿）*
 - [40-Linux命令-vim](01_Notes/40-Linux命令-vim.md)（附纸质笔记 + 终端实操）<br>
   *（vi/vim、三种模式、i/Esc/:wq、dd/yy/p/u、搜索；含终端实操与纸质原稿）*
+- [41-Linux用户权限与chmod](01_Notes/41-Linux用户权限与chmod.md)（附纸质笔记）<br>
+  *（root/su/sudo、用户与组、getent、ls -l、4/2/1、chmod、751；含纸质原稿）*
 - [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
   *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
 
