@@ -90,6 +90,8 @@
   *（which、find -name/-size、grep、wc、管道符、> 与 >>；含真实终端实操与纸质记录）*
 - [39-Linux命令-echo重定向-tail](01_Notes/39-Linux命令-echo重定向-tail.md)（附纸质笔记）<br>
   *（echo、反引号、> 覆盖/>> 追加、tail -f/-num；含终端实操与纸质原稿）*
+- [40-vim基础](01_Notes/40-vim基础.md)（附纸质笔记 + 终端实操）<br>
+  *（vi/vim、三种模式、i/Esc/:wq、dd/yy/p/u、搜索；含终端实操与纸质原稿）*
 - [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
   *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
 
