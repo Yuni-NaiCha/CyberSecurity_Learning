@@ -143,5 +143,5 @@ Hello ittest
 
 ## 七、关联
 
-- [38-Linux文件查找与管道](38-Linux文件查找与管道.md)
-- [34-Linux命令基础](34-Linux命令基础.md)
+- [38-Linux文件查找与管道](38-Linux命令-find-grep-wc-管道.md)
+- [34-Linux命令基础](34-Linux命令基础-ls-cd-pwd.md)

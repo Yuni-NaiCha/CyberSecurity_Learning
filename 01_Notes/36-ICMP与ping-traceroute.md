@@ -163,7 +163,7 @@ rtt min/avg/max/mdev = 37.573/37.898/38.329/0.274 ms
 ## 十、关联
 
 - [33-Linux目录结构](33-Linux目录结构.md)
-- [34-Linux命令基础](34-Linux命令基础.md)
-- [35-Linux基础命令实操](35-Linux基础命令实操.md)
+- [34-Linux命令基础](34-Linux命令基础-ls-cd-pwd.md)
+- [35-Linux基础命令实操](35-Linux命令实操-pwd-ls-cd.md)
 - [04-Linux网络命令实操](04-Linux网络命令实操.md)
 - [22-IPv4数据报首部格式](22-IPv4数据报首部格式.md)

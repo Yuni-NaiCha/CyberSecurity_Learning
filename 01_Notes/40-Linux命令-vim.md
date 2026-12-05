@@ -154,5 +154,5 @@ cat vimtest.txt
 
 ## 七、关联
 
-- [39-Linux命令-echo重定向-tail](39-Linux命令-echo重定向-tail.md)
-- [38-Linux文件查找与管道](38-Linux文件查找与管道.md)
+- [39-Linux命令-echo重定向-tail](39-Linux命令-echo-tail-重定向.md)
+- [38-Linux文件查找与管道](38-Linux命令-find-grep-wc-管道.md)

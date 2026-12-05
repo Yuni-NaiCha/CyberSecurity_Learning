@@ -196,6 +196,6 @@ cat note.txt
 
 ## 十、关联
 
-- [34-Linux命令基础](34-Linux命令基础.md)
-- [35-Linux基础命令实操](35-Linux基础命令实操.md)
-- [37-Linux命令进阶与路径](37-Linux命令进阶与路径.md)
+- [34-Linux命令基础](34-Linux命令基础-ls-cd-pwd.md)
+- [35-Linux基础命令实操](35-Linux命令实操-pwd-ls-cd.md)
+- [37-Linux命令进阶与路径](37-Linux命令进阶-mkdir-touch-cp-mv-rm.md)

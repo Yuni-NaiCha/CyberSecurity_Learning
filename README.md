@@ -80,17 +80,17 @@
   *（操作系统、Linux 内核与发行版、虚拟机、WSL、图形化与命令行、VirtualBox 快照）*
 - [33-Linux目录结构](01_Notes/33-Linux目录结构.md)  
   *（第 5 周：目录结构、路径、挂载）*
-- [34-Linux命令基础](01_Notes/34-Linux命令基础.md)（附纸质笔记）  
+- [34-Linux命令基础-ls-cd-pwd](01_Notes/34-Linux命令基础-ls-cd-pwd.md)（附纸质笔记）  
   *（终端、命令格式、ls -a/-l/-h、cd、pwd；仅收录已学习内容）*
-- [35-Linux基础命令实操](01_Notes/35-Linux基础命令实操.md)（附终端截图）  
+- [35-Linux命令实操-pwd-ls-cd](01_Notes/35-Linux命令实操-pwd-ls-cd.md)（附终端截图）  
   *（pwd、ls -lah、cd /etc、cd .. 的真实输出与观察记录）*
-- [37-Linux命令进阶与路径](01_Notes/37-Linux命令进阶与路径.md)（附纸质笔记 + 终端练习记录）<br>
+- [37-Linux命令进阶-mkdir-touch-cp-mv-rm](01_Notes/37-Linux命令进阶-mkdir-touch-cp-mv-rm.md)（附纸质笔记 + 终端练习记录）<br>
   *（mkdir/touch/cat/more、cp -r、mv、rm、路径、特殊字符、su/exit；rm -rf 高危提醒）*
-- [38-Linux文件查找与管道](01_Notes/38-Linux文件查找与管道.md)（附纸质笔记 + 终端实操）<br>
+- [38-Linux命令-find-grep-wc-管道](01_Notes/38-Linux命令-find-grep-wc-管道.md)（附纸质笔记 + 终端实操）<br>
   *（which、find -name/-size、grep、wc、管道符、> 与 >>；含真实终端实操与纸质记录）*
-- [39-Linux命令-echo重定向-tail](01_Notes/39-Linux命令-echo重定向-tail.md)（附纸质笔记）<br>
+- [39-Linux命令-echo-tail-重定向](01_Notes/39-Linux命令-echo-tail-重定向.md)（附纸质笔记 + 终端实操）<br>
   *（echo、反引号、> 覆盖/>> 追加、tail -f/-num；含终端实操与纸质原稿）*
-- [40-vim基础](01_Notes/40-vim基础.md)（附纸质笔记 + 终端实操）<br>
+- [40-Linux命令-vim](01_Notes/40-Linux命令-vim.md)（附纸质笔记 + 终端实操）<br>
   *（vi/vim、三种模式、i/Esc/:wq、dd/yy/p/u、搜索；含终端实操与纸质原稿）*
 - [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
   *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
