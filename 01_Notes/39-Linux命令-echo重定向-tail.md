@@ -100,13 +100,48 @@ tail -f 文件名
 
 ---
 
-## 五、纸质原稿
+## 五、终端实操记录（2026-12-05）
+
+**练习目录：** `~/practice`
+
+```bash
+cd ~/practice
+touch echotest.txt
+echo "Hello Linux" > echotest.txt
+cat echotest.txt
+echo "Hello ittest" >> echotest.txt
+cat echotest.txt
+tail -5 echotest.txt
+```
+
+**实际输出：**
+
+```
+第一次 cat：Hello Linux
+追加后 cat：
+Hello Linux
+Hello ittest
+
+tail -5：
+Hello Linux
+Hello ittest
+```
+
+**观察：**
+
+- `>` 第一次写入，文件里只有 `Hello Linux`。
+- `>>` 追加后，文件里有两行；`cat` 显示两行。
+- `tail -5` 只显示末尾 5 行；文件只有两行，所以两行都显示。
+
+![echo 重定向与 tail 终端实操](images/39-linux-echo-tail-terminal.png)
+
+## 六、纸质原稿
 
 ![echo 与反引号纸质笔记](images/39-linux-echo.JPG)
 
 ![重定向与 tail 纸质笔记](images/39-linux-redirect-tail.JPG)
 
-## 六、关联
+## 七、关联
 
 - [38-Linux文件查找与管道](38-Linux文件查找与管道.md)
 - [34-Linux命令基础](34-Linux命令基础.md)
