@@ -66,6 +66,8 @@
   *（IPv4 首部手写表；含 4000 字节分片计算示例）*
 - [36-ICMP 与 ping/traceroute](01_Notes/36-ICMP与ping-traceroute.md)（附纸质笔记 + Wireshark 抓包）  
   *（ICMP 差错/询问报文、ping 的 Echo、traceroute 的 TTL 原理；Windows tracert 与 Linux traceroute 差异；Type 8/0 抓包核对）*
+- [42-DHCP、NAT/VPN 与网关路由](01_Notes/42-DHCP、NAT-VPN与网关路由.md)（附纸质笔记）<br>
+  *（DHCP：DORA、租约 50%/87.5%/到期、67/68、Rogue DHCP 与 Snooping；NAT：私有地址三段、SNAT/DNAT/PAT、不加密；VPN：加密隧道、身份认证、远程接入/站点到站点；网关、路由表、最长前缀匹配、直连/间接路由；含纸质原稿）*
 
 #### 🔌 网络接口层（数据链路层 + 物理层）
 - [09-集线器与交换机的原理及自学习流程笔记](01_Notes/09-集线器与交换机的原理及自学习流程笔记.md)（附纸质笔记）  
@@ -78,7 +80,7 @@
   *（ip a, ping, ping -c 5, traceroute, nslookup, curl -v, cat /etc/resolv.conf, systemctl status NetworkManager）*
 - [32-Linux基础与虚拟机](01_Notes/32-Linux基础与虚拟机.md)（附纸质笔记）  
   *（操作系统、Linux 内核与发行版、虚拟机、WSL、图形化与命令行、VirtualBox 快照）*
-- [33-Linux目录结构](01_Notes/33-Linux目录结构.md)  
+- [33-Linux目录结构](01_Notes/33-Linux目录结构.md)（附纸质笔记）  
   *（第 5 周：目录结构、路径、挂载）*
 - [34-Linux命令基础-ls-cd-pwd](01_Notes/34-Linux命令基础-ls-cd-pwd.md)（附纸质笔记）  
   *（终端、命令格式、ls -a/-l/-h、cd、pwd；仅收录已学习内容）*

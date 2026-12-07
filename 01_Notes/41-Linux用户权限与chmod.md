@@ -178,7 +178,37 @@ chmod u=rwx,g=rx,o=x 文件
 
 ---
 
-## 七、纸质原稿
+## 七、身份与权限排查四件套（安全常用）
+
+🎯 **总体解释**：拿到一台 Linux 主机，先确认“我是谁、我属于哪些组、系统里有哪些用户、我能借到多大权限”。这四条是权限排查、提权检查和应急响应的入口。
+
+🔧 **硬核解析**：
+
+```bash
+whoami
+id
+getent passwd | head -5
+sudo -l
+```
+
+- `whoami`：显示当前有效用户名。
+- `id`：显示 UID、GID、所属组；重点看是否在 `sudo`、`wheel`、`adm` 等组里。
+- `getent passwd | head -5`：从系统用户数据库拉前 5 行；每行格式为  
+  `用户名:密码(x):UID:GID:描述:HOME:登录Shell`。  
+  安全排查时看有没有异常 UID 0 账号、不该有的登录 Shell。
+- `sudo -l`：列出当前用户能通过 sudo 执行哪些命令；重点看有没有 `NOPASSWD: ALL`、可写脚本、可提权的命令。
+
+💬 **大白话翻译**：先问“我是谁”，再问“我属于哪个圈子”，再看“系统里还有谁”，最后看“我能借到多大的权力”。四条连起来，就是权限排查的第一步。
+
+⚠️ **安全边界**：
+
+- `getent passwd` 是只读枚举，但只在自己有授权的机器/靶场上用。
+- `sudo -l` 只是查看，不等于可以随便提权；发现配置问题要报告，不要擅自利用。
+- 真实单位/他人系统，没有书面授权不碰。
+
+---
+
+## 八、纸质原稿
 
 ![root、su、sudo 纸质笔记](images/41-linux-root-su-sudo.JPG)
 
@@ -188,7 +218,7 @@ chmod u=rwx,g=rx,o=x 文件
 
 ![chmod 与权限码纸质笔记](images/41-linux-chmod.JPG)
 
-## 八、关联
+## 九、关联
 
 - [40-Linux命令-vim](40-Linux命令-vim.md)
 - [39-Linux命令-echo-tail-重定向](39-Linux命令-echo-tail-重定向.md)
