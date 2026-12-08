@@ -198,6 +198,83 @@ sudo -l
   安全排查时看有没有异常 UID 0 账号、不该有的登录 Shell。
 - `sudo -l`：列出当前用户能通过 sudo 执行哪些命令；重点看有没有 `NOPASSWD: ALL`、可写脚本、可提权的命令。
 
+### `sudo` / `wheel` / `adm` 三个组
+
+- **sudo**：Debian/Ubuntu 体系里最常见的“可提权”组；成员能否 sudo、能执行什么，最终由 `/etc/sudoers` 决定。Ubuntu 安装时创建的第一个用户通常在这个组。
+- **wheel**：RHEL/CentOS/Fedora 体系传统的管理员组；很多发行版在 sudoers 里配置了 `%wheel ALL=(ALL) ALL`。Debian/Ubuntu 上也可能存在这个组，但不一定是默认提权组。
+- **adm**：Debian/Ubuntu 里偏“看日志”的组，常用来读取 `/var/log` 下的日志；它**不默认等于 sudo 管理员**，不要看到 adm 就以为能提权。
+
+**排查时：**
+
+```bash
+id
+getent group sudo wheel adm
+```
+
+- `id` 看自己实际在不在这些组。
+- `getent group` 看组里有哪些成员。
+- 真正能不能 sudo，仍要看 `sudo -l`，不能只看组名。
+
+### 实机记录（2026-12-08）
+
+```text
+$ whoami
+user
+
+$ id
+uid=1000(user) gid=1000(user) groups=1000(user),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),122(lpadmin),135(lxd),136(sambashare)
+```
+
+**读法：**
+
+- 普通用户 `user`，UID 1000；UID 0 才是 root。
+- 在 `sudo` 组（27）→ 具备通过 sudo 提权的入口。
+- 在 `adm` 组（4）→ 可读部分日志，不等于 root。
+- 不在 `wheel` 组；Ubuntu 默认也不用 wheel 作为提权组。
+
+```text
+$ getent passwd | head -5
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+...
+```
+
+- 系统账号很多是 `nologin`，不能登录，正常。
+- 重点看有没有“非 root 但 UID=0”的异常账号；本次没有。
+
+```text
+$ sudo -l
+[sudo] user 的密码：
+匹配 %2$s 上 %1$s 的默认条目：
+    env_reset, mail_badpass,
+    secure_path=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin,
+    use_pty
+
+用户 user 可以在 user-VirtualBox 上运行以下命令：
+    (ALL : ALL) ALL
+```
+
+**读法：**
+
+- `(ALL : ALL) ALL` = 该用户可以通过 sudo 以任意用户/任意组执行任意命令；权限很大，但当前仍需输入自己的密码（没有 `NOPASSWD`）。
+- 这是 Ubuntu 安装时第一个用户加入 `sudo` 组后的常见默认配置。
+
+```text
+$ getent group sudo wheel adm
+sudo:x:27:user
+adm:x:4:syslog,user
+```
+
+- `sudo` 组：27，成员 `user`。
+- `adm` 组：4，成员有 `syslog` 和 `user`；偏日志读取。
+- `wheel` 没有输出：这台 Ubuntu 上默认没有这个组，正常。
+
+**注意：** `sudo -l` 结尾是小写字母 `l`（list），不是数字 `1`。
+
+![sudo -l 正确输出与 sudo/wheel/adm 组成员](images/41-identity-sudo-l.png)
+
+
+
 💬 **大白话翻译**：先问“我是谁”，再问“我属于哪个圈子”，再看“系统里还有谁”，最后看“我能借到多大的权力”。四条连起来，就是权限排查的第一步。
 
 ⚠️ **安全边界**：
@@ -217,6 +294,10 @@ sudo -l
 ![getent 与权限查看纸质笔记](images/41-linux-getent-permissions.JPG)
 
 ![chmod 与权限码纸质笔记](images/41-linux-chmod.JPG)
+
+![身份与权限排查四件套纸质笔记 1](images/41-identity-1.JPG)
+
+![身份与权限排查四件套纸质笔记 2](images/41-identity-2.JPG)
 
 ## 九、关联
 
