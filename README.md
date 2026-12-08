@@ -95,11 +95,13 @@
 - [40-Linux命令-vim](01_Notes/40-Linux命令-vim.md)（附纸质笔记 + 终端实操）<br>
   *（vi/vim、三种模式、i/Esc/:wq、dd/yy/p/u、搜索）*
 - [41-Linux用户权限与chmod](01_Notes/41-Linux用户权限与chmod.md)（附纸质笔记）<br>
-  *（root/su/sudo、用户与组、getent、ls -l、4/2/1、chmod、751；身份排查四件套 whoami/id/getent/sudo -l、sudo/wheel/adm；chmod 危险操作沙盒：000/644、rm、find -delete、mv 覆盖）*
+  *（root/su/sudo、用户与组、getent、ls -l、4/2/1、chmod、751；身份排查四件套 whoami/id/getent/sudo -l、sudo/wheel/adm）*
 - [43-第五周复盘与总结](01_Notes/43-第五周复盘与总结.md)  <br>
   *（Linux 目录与路径、文件操作、find/grep/管道、echo/tail、vim、用户与权限、身份排查四件套；含命令链与已纠正的理解）*
 - [44-Linux命令-chown与chgrp](01_Notes/44-Linux命令-chown与chgrp.md)（附纸质笔记 + 终端实操）<br>
   *（chown 语法与 -R/-v/-c/--reference/-h；chgrp 只改属组；ls -l 第三列属主、第四列属组；含纸质原稿与前后对比截图）*
+- [45-Linux危险操作沙盒实操](01_Notes/45-Linux危险操作沙盒实操.md)（附实机截图）<br>
+  *（chmod 000/644、chmod -R 000 锁目录与恢复、rm -rf、find -print 后 -delete、mv 覆盖；只在 ~/practice 沙盒）*
 - [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
   *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
 
