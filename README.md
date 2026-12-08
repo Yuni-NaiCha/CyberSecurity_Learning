@@ -83,19 +83,19 @@
 - [33-Linux目录结构](01_Notes/33-Linux目录结构.md)（附纸质笔记）  
   *（第 5 周：目录结构、路径、挂载）*
 - [34-Linux命令基础-ls-cd-pwd](01_Notes/34-Linux命令基础-ls-cd-pwd.md)（附纸质笔记）  
-  *（终端、命令格式、ls -a/-l/-h、cd、pwd；仅收录已学习内容）*
+  *（终端、命令格式、ls -a/-l/-h、cd、pwd）*
 - [35-Linux命令实操-pwd-ls-cd](01_Notes/35-Linux命令实操-pwd-ls-cd.md)（附终端截图）  
   *（pwd、ls -lah、cd /etc、cd .. 的真实输出与观察记录）*
 - [37-Linux命令进阶-mkdir-touch-cp-mv-rm](01_Notes/37-Linux命令进阶-mkdir-touch-cp-mv-rm.md)（附纸质笔记 + 终端练习记录）<br>
   *（mkdir/touch/cat/more、cp -r、mv、rm、路径、特殊字符、su/exit；rm -rf 高危提醒）*
 - [38-Linux命令-find-grep-wc-管道](01_Notes/38-Linux命令-find-grep-wc-管道.md)（附纸质笔记 + 终端实操）<br>
-  *（which、find -name/-size、grep、wc、管道符、> 与 >>；含真实终端实操与纸质记录）*
+  *（which、find -name/-size、grep、wc、管道符、> 与 >>）*
 - [39-Linux命令-echo-tail-重定向](01_Notes/39-Linux命令-echo-tail-重定向.md)（附纸质笔记 + 终端实操）<br>
-  *（echo、反引号、> 覆盖/>> 追加、tail -f/-num；含终端实操与纸质原稿）*
+  *（echo、反引号、> 覆盖/>> 追加、tail -f/-num）*
 - [40-Linux命令-vim](01_Notes/40-Linux命令-vim.md)（附纸质笔记 + 终端实操）<br>
-  *（vi/vim、三种模式、i/Esc/:wq、dd/yy/p/u、搜索；含终端实操与纸质原稿）*
+  *（vi/vim、三种模式、i/Esc/:wq、dd/yy/p/u、搜索）*
 - [41-Linux用户权限与chmod](01_Notes/41-Linux用户权限与chmod.md)（附纸质笔记）<br>
-  *（root/su/sudo、用户与组、getent、ls -l、4/2/1、chmod、751；身份排查四件套 whoami/id/getent/sudo -l、sudo/wheel/adm；chmod 危险操作沙盒：000/644、rm、find -delete、mv 覆盖；含纸质原稿与实机输出）*
+  *（root/su/sudo、用户与组、getent、ls -l、4/2/1、chmod、751；身份排查四件套 whoami/id/getent/sudo -l、sudo/wheel/adm；chmod 危险操作沙盒：000/644、rm、find -delete、mv 覆盖）*
 - [43-第五周复盘与总结](01_Notes/43-第五周复盘与总结.md)  <br>
   *（Linux 目录与路径、文件操作、find/grep/管道、echo/tail、vim、用户与权限、身份排查四件套；含命令链与已纠正的理解）*
 - [44-Linux命令-chown与chgrp](01_Notes/44-Linux命令-chown与chgrp.md)（附纸质笔记 + 终端实操）<br>
