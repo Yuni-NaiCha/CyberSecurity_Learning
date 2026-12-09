@@ -102,6 +102,12 @@
   *（chown 语法与 -R/-v/-c/--reference/-h；chgrp 只改属组；ls -l 第三列属主、第四列属组；含纸质原稿与前后对比截图）*
 - [45-Linux危险操作沙盒实操](01_Notes/45-Linux危险操作沙盒实操.md)（附实机截图）<br>
   *（chmod 000/644、chmod -R 000 锁目录与恢复、rm -rf、find -print 后 -delete、mv 覆盖；只在 ~/practice 沙盒）*
+- [46-Linux命令-apt-yum-systemctl](01_Notes/46-Linux命令-apt-yum-systemctl.md)（附纸质笔记）<br>
+  *（yum/apt 安装、卸载、搜索、依赖；systemctl start/stop/status/enable/disable；常用服务名；含 apt update 实机输出）*
+- [47-Linux命令-终端快捷键-history](01_Notes/47-Linux命令-终端快捷键-history.md)（附纸质笔记）<br>
+  *（Ctrl+C/D/Z/L、Ctrl+A/E/←→/W/U/K；history、!前缀、Ctrl+R；历史中的密码风险）*
+- [48-Linux命令-ping-wget-curl](01_Notes/48-Linux命令-ping-wget-curl.md)（附纸质笔记）<br>
+  *（ping -c、wget -b、curl -I/-i/-v/-L/-H/-o、选项合并；curl -v 不是抓包；含 ping/wget/curl -v 实机输出）*
 - [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
   *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
 
