@@ -86,7 +86,7 @@
   *（终端、命令格式、ls -a/-l/-h、cd、pwd）*
 - [35-Linux命令实操-pwd-ls-cd](01_Notes/35-Linux命令实操-pwd-ls-cd.md)（附终端截图）  
   *（pwd、ls -lah、cd /etc、cd .. 的真实输出与观察记录）*
-- [37-Linux命令进阶-mkdir-touch-cp-mv-rm](01_Notes/37-Linux命令进阶-mkdir-touch-cp-mv-rm.md)（附纸质笔记 + 终端练习记录）<br>
+- [37-Linux命令-文件操作-mkdir-touch-cp-mv-rm](01_Notes/37-Linux命令-文件操作-mkdir-touch-cp-mv-rm.md)（附纸质笔记 + 终端练习记录）<br>
   *（mkdir/touch/cat/more、cp -r、mv、rm、路径、特殊字符、su/exit；rm -rf 高危提醒）*
 - [38-Linux命令-find-grep-wc-管道](01_Notes/38-Linux命令-find-grep-wc-管道.md)（附纸质笔记 + 终端实操）<br>
   *（which、find -name/-size、grep、wc、管道符、> 与 >>）*
@@ -94,11 +94,11 @@
   *（echo、反引号、> 覆盖/>> 追加、tail -f/-num）*
 - [40-Linux命令-vim](01_Notes/40-Linux命令-vim.md)（附纸质笔记 + 终端实操）<br>
   *（vi/vim、三种模式、i/Esc/:wq、dd/yy/p/u、搜索）*
-- [41-Linux用户权限与chmod](01_Notes/41-Linux用户权限与chmod.md)（附纸质笔记）<br>
+- [41-Linux命令-chmod-用户权限](01_Notes/41-Linux命令-chmod-用户权限.md)（附纸质笔记）<br>
   *（root/su/sudo、用户与组、getent、ls -l、4/2/1、chmod、751；身份排查四件套 whoami/id/getent/sudo -l、sudo/wheel/adm）*
 - [43-第五周复盘与总结](01_Notes/43-第五周复盘与总结.md)  <br>
   *（Linux 目录与路径、文件操作、find/grep/管道、echo/tail、vim、用户与权限、身份排查四件套；含命令链与已纠正的理解）*
-- [44-Linux命令-chown与chgrp](01_Notes/44-Linux命令-chown与chgrp.md)（附纸质笔记 + 终端实操）<br>
+- [44-Linux命令-chown-chgrp](01_Notes/44-Linux命令-chown-chgrp.md)（附纸质笔记 + 终端实操）<br>
   *（chown 语法与 -R/-v/-c/--reference/-h；chgrp 只改属组；ls -l 第三列属主、第四列属组；含纸质原稿与前后对比截图）*
 - [45-Linux危险操作沙盒实操](01_Notes/45-Linux危险操作沙盒实操.md)（附实机截图）<br>
   *（chmod 000/644、chmod -R 000 锁目录与恢复、rm -rf、find -print 后 -delete、mv 覆盖；只在 ~/practice 沙盒）*
@@ -108,6 +108,12 @@
   *（Ctrl+C/D/Z/L、Ctrl+A/E/←→/W/U/K；history、!前缀、Ctrl+R；历史中的密码风险）*
 - [48-Linux命令-ping-wget-curl](01_Notes/48-Linux命令-ping-wget-curl.md)（附纸质笔记）<br>
   *（ping -c、wget -b、curl -I/-i/-v/-L/-H/-o、选项合并；curl -v 不是抓包；含 ping/wget/curl -v 实机输出）*
+- [49-Linux命令-端口与nmap-netstat](01_Notes/49-Linux命令-端口与nmap-netstat.md)（附纸质笔记）<br>
+  *（物理/虚拟端口；nmap 扫端口；netstat/ss 看本机占用）*
+- [50-Linux命令-进程管理-ps-kill](01_Notes/50-Linux命令-进程管理-ps-kill.md)（附纸质笔记）<br>
+  *（进程/PID；ps -ef 字段；kill TERM/-9）*
+- [51-Linux命令-主机状态监控-top-df-iostat-sar](01_Notes/51-Linux命令-主机状态监控-top-df-iostat-sar.md)（附纸质笔记）<br>
+  *（top 列与交互键；df -h；iostat -x 的 %util/await；sar -n DEV 的 rx/tx；journalctl 看日志）*
 - [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
   *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
 

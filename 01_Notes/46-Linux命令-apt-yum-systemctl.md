@@ -111,6 +111,6 @@ journalctl -u ssh -n 50
 
 ## 七、关联
 
-- [41-Linux用户权限与chmod](41-Linux用户权限与chmod.md)
-- [44-Linux命令-chown与chgrp](44-Linux命令-chown与chgrp.md)
+- [41-Linux用户权限与chmod](41-Linux命令-chmod-用户权限.md)
+- [44-Linux命令-chown与chgrp](44-Linux命令-chown-chgrp.md)
 - [45-Linux危险操作沙盒实操](45-Linux危险操作沙盒实操.md)

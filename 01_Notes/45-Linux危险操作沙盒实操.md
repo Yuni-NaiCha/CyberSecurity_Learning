@@ -103,6 +103,6 @@ cat danger-test/keep/a.txt
 
 ## 关联
 
-- [41-Linux用户权限与chmod](41-Linux用户权限与chmod.md)
-- [37-Linux命令进阶-mkdir-touch-cp-mv-rm](37-Linux命令进阶-mkdir-touch-cp-mv-rm.md)
+- [41-Linux用户权限与chmod](41-Linux命令-chmod-用户权限.md)
+- [37-Linux命令进阶-mkdir-touch-cp-mv-rm](37-Linux命令-文件操作-mkdir-touch-cp-mv-rm.md)
 - [38-Linux命令-find-grep-wc-管道](38-Linux命令-find-grep-wc-管道.md)

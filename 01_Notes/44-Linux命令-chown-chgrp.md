@@ -1,4 +1,4 @@
-# 44-Linux命令-chown与chgrp
+# 44-Linux命令-chown-chgrp
 
 > 命令笔记：先记语法和参数，再用 `ls -l` 看属主/属组的变化。chmod 改权限，chown 改主人，别混。
 
@@ -97,6 +97,6 @@ ls -l 文件
 
 ## 七、关联
 
-- [41-Linux用户权限与chmod](41-Linux用户权限与chmod.md)
-- [37-Linux命令进阶-mkdir-touch-cp-mv-rm](37-Linux命令进阶-mkdir-touch-cp-mv-rm.md)
+- [41-Linux用户权限与chmod](41-Linux命令-chmod-用户权限.md)
+- [37-Linux命令进阶-mkdir-touch-cp-mv-rm](37-Linux命令-文件操作-mkdir-touch-cp-mv-rm.md)
 - [40-Linux命令-vim](40-Linux命令-vim.md)

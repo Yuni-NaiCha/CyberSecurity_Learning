@@ -1,4 +1,4 @@
-# 41-Linux用户权限与chmod
+# 41-Linux命令-chmod-用户权限
 
 > 纸质原稿在文末。
 
@@ -309,4 +309,4 @@ adm:x:4:syslog,user
 
 - [40-Linux命令-vim](40-Linux命令-vim.md)
 - [39-Linux命令-echo-tail-重定向](39-Linux命令-echo-tail-重定向.md)
-- [37-Linux命令进阶-mkdir-touch-cp-mv-rm](37-Linux命令进阶-mkdir-touch-cp-mv-rm.md)
+- [37-Linux命令进阶-mkdir-touch-cp-mv-rm](37-Linux命令-文件操作-mkdir-touch-cp-mv-rm.md)
