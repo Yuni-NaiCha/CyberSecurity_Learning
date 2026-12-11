@@ -94,27 +94,25 @@
   *（echo、反引号、> 覆盖/>> 追加、tail -f/-num）*
 - [40-Linux命令-vim](01_Notes/40-Linux命令-vim.md)（附纸质笔记 + 终端实操）<br>
   *（vi/vim、三种模式、i/Esc/:wq、dd/yy/p/u、搜索）*
-- [41-Linux命令-chmod-用户权限](01_Notes/41-Linux命令-chmod-用户权限.md)（附纸质笔记）<br>
+- [41-Linux命令-chmod-用户权限](01_Notes/41-Linux命令-chmod-用户权限.md)（附纸质笔记 + 终端实操）<br>
   *（root/su/sudo、用户与组、getent、ls -l、4/2/1、chmod、751；身份排查四件套 whoami/id/getent/sudo -l、sudo/wheel/adm）*
-- [43-第五周复盘与总结](01_Notes/43-第五周复盘与总结.md)  <br>
-  *（Linux 目录与路径、文件操作、find/grep/管道、echo/tail、vim、用户与权限、身份排查四件套；含命令链与已纠正的理解）*
 - [44-Linux命令-chown-chgrp](01_Notes/44-Linux命令-chown-chgrp.md)（附纸质笔记 + 终端实操）<br>
   *（chown 语法与 -R/-v/-c/--reference/-h；chgrp 只改属组；ls -l 第三列属主、第四列属组；含纸质原稿与前后对比截图）*
 - [45-Linux危险操作沙盒实操](01_Notes/45-Linux危险操作沙盒实操.md)（附实机截图）<br>
   *（chmod 000/644、chmod -R 000 锁目录与恢复、rm -rf、find -print 后 -delete、mv 覆盖；只在 ~/practice 沙盒）*
-- [46-Linux命令-apt-yum-systemctl](01_Notes/46-Linux命令-apt-yum-systemctl.md)（附纸质笔记）<br>
+- [46-Linux命令-apt-yum-systemctl](01_Notes/46-Linux命令-apt-yum-systemctl.md)（附纸质笔记 + 终端实操）<br>
   *（yum/apt 安装、卸载、搜索、依赖；systemctl start/stop/status/enable/disable；常用服务名；含 apt update 实机输出）*
 - [47-Linux命令-终端快捷键-history](01_Notes/47-Linux命令-终端快捷键-history.md)（附纸质笔记）<br>
   *（Ctrl+C/D/Z/L、Ctrl+A/E/←→/W/U/K；history、!前缀、Ctrl+R；历史中的密码风险）*
-- [48-Linux命令-ping-wget-curl](01_Notes/48-Linux命令-ping-wget-curl.md)（附纸质笔记）<br>
+- [48-Linux命令-ping-wget-curl](01_Notes/48-Linux命令-ping-wget-curl.md)（附纸质笔记 + 终端实操）<br>
   *（ping -c、wget -b、curl -I/-i/-v/-L/-H/-o、选项合并；curl -v 不是抓包；含 ping/wget/curl -v 实机输出）*
-- [49-Linux命令-端口与nmap-netstat](01_Notes/49-Linux命令-端口与nmap-netstat.md)（附纸质笔记）<br>
+- [49-Linux命令-端口与nmap-netstat](01_Notes/49-Linux命令-端口与nmap-netstat.md)（附纸质笔记 + 终端实操）<br>
   *（物理/虚拟端口；nmap 扫端口；netstat/ss 看本机占用）*
-- [50-Linux命令-进程管理-ps-kill](01_Notes/50-Linux命令-进程管理-ps-kill.md)（附纸质笔记）<br>
+- [50-Linux命令-进程管理-ps-kill](01_Notes/50-Linux命令-进程管理-ps-kill.md)（附纸质笔记 + 终端实操）<br>
   *（进程/PID；ps -ef 字段；kill TERM/-9）*
-- [51-Linux命令-主机状态监控-top-df-iostat-sar](01_Notes/51-Linux命令-主机状态监控-top-df-iostat-sar.md)（附纸质笔记）<br>
+- [51-Linux命令-主机状态监控-top-df-iostat-sar](01_Notes/51-Linux命令-主机状态监控-top-df-iostat-sar.md)（附纸质笔记 + 终端实操）<br>
   *（top 列与交互键；df -h；iostat -x 的 %util/await；sar -n DEV 的 rx/tx；journalctl 看日志）*
-- [52-Linux服务-nginx基础](01_Notes/52-Linux服务-nginx基础.md)（附纸质笔记）<br>
+- [52-Linux服务-nginx基础](01_Notes/52-Linux服务-nginx基础.md)（附纸质笔记 + 终端实操）<br>
   *（Web 服务器/反向代理；apt 安装；systemctl 启停/reload；/etc/nginx 配置；nginx -t；curl -I 验证）*
 - [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
   *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
@@ -144,6 +142,10 @@
   *（第 3 周复盘：TCP 三次握手与可靠传输、HTTP 请求与响应、抓包链 DNS→TCP→HTTP、状态码）*
 - [30-第 1 月验收表](01_Notes/30-第1月验收表.md)  
   *（五项全勾：报告齐 / 笔记齐 / 讲清分层 / 画全链路 / 虚机互 ping）*
+- [54-第四周复盘与总结](01_Notes/54-第四周复盘与总结.md)  
+  *（哈希与密码存储、TLS 握手与证书链、GPG 签名、第 1 月验收；含 RSA/ECDHE 区分与桥接排错顺序）*
+- [43-第五周复盘与总结](01_Notes/43-第五周复盘与总结.md)  <br>
+  *（Linux 目录与路径、文件操作、find/grep/管道、echo/tail、vim、用户与权限、身份排查四件套；含命令链与已纠正的理解）*
 
 ---
 

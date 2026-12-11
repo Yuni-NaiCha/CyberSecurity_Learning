@@ -105,11 +105,52 @@ ss -lntp | grep ':22 '
 - `ss` 通常比 `netstat` 快，现代 Linux 优先用 `ss`。
 - 这台 Ubuntu 上能看到 `127.0.0.1:631`（CUPS 打印）和 `127.0.0.53%lo:53`（systemd-resolved），没有 `22` 是因为没装 ssh 服务端。
 
-## 五、纸质原稿
+## 五、终端实操（2026-12-11）
+
+**nmap 扫描本机：**
+
+```bash
+nmap 127.0.0.1
+```
+
+**结果：**
+
+```
+631/tcp open  ipp
+999 closed
+```
+
+- 631 是 CUPS 打印服务。
+- 没有 22，因为没装 ssh 服务端。
+
+**ss 看监听：**
+
+```bash
+ss -lntp
+```
+
+```
+127.0.0.1:631
+127.0.0.53%lo:53
+[::1]:631
+```
+
+**经验：**
+
+```
+grep ':22 ' 的末尾空格很重要
+只写 grep 22 会匹配到 PID 里带 22 的行
+```
+
+![netstat 终端输出](images/49-netstat-terminal.png)
+
+![nmap 与 ss 终端输出](images/49-nmap-ss-terminal.png)
+
+## 六、纸质原稿
 
 ![端口、nmap 与 netstat 纸质笔记](images/49-port-nmap-netstat.JPG)
 
-## 六、关联
+## 七、关联
 
 - [48-Linux命令-ping-wget-curl](48-Linux命令-ping-wget-curl.md)
 - [50-Linux命令-进程管理-ps-kill-top](50-Linux命令-进程管理-ps-kill-top.md)

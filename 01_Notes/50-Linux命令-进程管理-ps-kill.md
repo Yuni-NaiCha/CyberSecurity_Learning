@@ -60,11 +60,48 @@ kill [-9] 进程ID
 - 不要随便杀 `systemd`、网络、SSH、日志服务。
 - 杀了 PID 以后，父进程可能重新拉起它。
 
-## 四、纸质原稿
+## 四、终端实操（2026-12-11）
+
+**ps 快照：**
+
+```bash
+ps -ef | head
+```
+
+**看到的是开机进程/内核线程：**
+
+```
+root 1 0 /sbin/init
+root 2 0 [kthreadd]
+```
+
+**top 实时：**
+
+```bash
+top
+```
+
+**本次结果：**
+
+```
+load average: 0.16, 0.28, 0.17
+%Cpu(s): 99.1 id
+Tasks: 252 total, 1 running
+```
+
+- `id` 高 = CPU 空闲。
+- `1 running` = 当前只有 top 自己在跑。
+- `q` 退出。
+
+![ps -ef 终端输出](images/50-ps-ef.png)
+
+![top 终端输出](images/50-top.png)
+
+## 五、纸质原稿
 
 ![进程、ps、kill 纸质笔记](images/50-process-ps-kill.JPG)
 
-## 五、关联
+## 六、关联
 
 - [49-Linux命令-端口与nmap-netstat](49-Linux命令-端口与nmap-netstat.md)
 - [51-Linux命令-主机状态监控-top-df-iostat-sar](51-Linux命令-主机状态监控-top-df-iostat-sar.md)

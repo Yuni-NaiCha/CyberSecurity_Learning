@@ -175,13 +175,48 @@ journalctl -u nginx -n 50
 - 日志默认从旧到新，最新在最后。
 - 看服务问题时，`systemctl status 服务名` 和 `journalctl -u 服务名` 一起用。
 
-## 六、纸质原稿
+## 六、终端实操（2026-12-11）
+
+**df：**
+
+```bash
+df -h
+```
+
+- 根分区 `/dev/sda3`：31%。
+- `/dev/sr0` 100% 是 VirtualBox Guest Additions 光盘，只读，正常。
+
+**iostat：**
+
+```bash
+iostat -x
+```
+
+- `sda` 的 `%util` 约 2.96%，磁盘基本不忙。
+- `await` 约 0.81，等待不高。
+
+**sar：**
+
+```bash
+sar -n DEV 1 3
+```
+
+- 虚拟机基本空闲，`rxkB/s` / `txkB/s` 多数为 0。
+- `enp0s3` 偶尔有一个包，正常。
+
+![df -h 终端输出](images/51-df.png)
+
+![iostat -x 终端输出](images/51-iostat.png)
+
+![sar -n DEV 终端输出](images/51-sar.png)
+
+## 七、纸质原稿
 
 ![top 主机状态监控纸质笔记](images/51-top-monitor.JPG)
 
 ![df、iostat、sar 纸质笔记](images/51-df-iostat-sar.JPG)
 
-## 七、关联
+## 八、关联
 
 - [50-Linux命令-进程管理-ps-kill](50-Linux命令-进程管理-ps-kill.md)
 - [49-Linux命令-端口与nmap-netstat](49-Linux命令-端口与nmap-netstat.md)
