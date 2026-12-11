@@ -114,6 +114,8 @@
   *（进程/PID；ps -ef 字段；kill TERM/-9）*
 - [51-Linux命令-主机状态监控-top-df-iostat-sar](01_Notes/51-Linux命令-主机状态监控-top-df-iostat-sar.md)（附纸质笔记）<br>
   *（top 列与交互键；df -h；iostat -x 的 %util/await；sar -n DEV 的 rx/tx；journalctl 看日志）*
+- [52-Linux服务-nginx基础](01_Notes/52-Linux服务-nginx基础.md)（附纸质笔记）<br>
+  *（Web 服务器/反向代理；apt 安装；systemctl 启停/reload；/etc/nginx 配置；nginx -t；curl -I 验证）*
 - [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
   *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
 
