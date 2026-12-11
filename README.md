@@ -75,17 +75,37 @@
 - [08-ARP表抓包记录与双端对比](01_Notes/08-ARP表抓包记录与双端对比.md)  
   *（Windows与Linux端ARP表抓包实操、DNS解析故障排错与网络工具安装；跨层：ARP 属网络层协议）*
 
-### 🐧 三、Linux 系统与网络命令
+### 🐧 三、Linux 系统与运维基础
+
+#### 🌐 网络命令与排障
+
 - [04-Linux网络命令实操](01_Notes/04-Linux网络命令实操.md)  
   *（ip a, ping, ping -c 5, traceroute, nslookup, curl -v, cat /etc/resolv.conf, systemctl status NetworkManager）*
+- [48-Linux命令-ping-wget-curl](01_Notes/48-Linux命令-ping-wget-curl.md)（附纸质笔记 + 终端实操）<br>
+  *（ping -c、wget -b、curl -I/-i/-v/-L/-H/-o、选项合并；curl -v 不是抓包；含 ping/wget/curl -v 实机输出）*
+- [49-Linux命令-端口与nmap-netstat](01_Notes/49-Linux命令-端口与nmap-netstat.md)（附纸质笔记 + 终端实操）<br>
+  *（物理/虚拟端口；nmap 扫端口；netstat/ss 看本机占用）*
+
+#### 🧱 入门与环境
+
 - [32-Linux基础与虚拟机](01_Notes/32-Linux基础与虚拟机.md)（附纸质笔记）  
   *（操作系统、Linux 内核与发行版、虚拟机、WSL、图形化与命令行、VirtualBox 快照）*
 - [33-Linux目录结构](01_Notes/33-Linux目录结构.md)（附纸质笔记）  
   *（第 5 周：目录结构、路径、挂载）*
+- [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
+  *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
+
+#### ⌨️ 基础命令与终端
+
 - [34-Linux命令基础-ls-cd-pwd](01_Notes/34-Linux命令基础-ls-cd-pwd.md)（附纸质笔记）  
   *（终端、命令格式、ls -a/-l/-h、cd、pwd）*
 - [35-Linux命令实操-pwd-ls-cd](01_Notes/35-Linux命令实操-pwd-ls-cd.md)（附终端截图）  
   *（pwd、ls -lah、cd /etc、cd .. 的真实输出与观察记录）*
+- [47-Linux命令-终端快捷键-history](01_Notes/47-Linux命令-终端快捷键-history.md)（附纸质笔记）<br>
+  *（Ctrl+C/D/Z/L、Ctrl+A/E/←→/W/U/K；history、!前缀、Ctrl+R；历史中的密码风险）*
+
+#### 📄 文件与文本
+
 - [37-Linux命令-文件操作-mkdir-touch-cp-mv-rm](01_Notes/37-Linux命令-文件操作-mkdir-touch-cp-mv-rm.md)（附纸质笔记 + 终端练习记录）<br>
   *（mkdir/touch/cat/more、cp -r、mv、rm、路径、特殊字符、su/exit；rm -rf 高危提醒）*
 - [38-Linux命令-find-grep-wc-管道](01_Notes/38-Linux命令-find-grep-wc-管道.md)（附纸质笔记 + 终端实操）<br>
@@ -94,28 +114,26 @@
   *（echo、反引号、> 覆盖/>> 追加、tail -f/-num）*
 - [40-Linux命令-vim](01_Notes/40-Linux命令-vim.md)（附纸质笔记 + 终端实操）<br>
   *（vi/vim、三种模式、i/Esc/:wq、dd/yy/p/u、搜索）*
+
+#### 👤 用户与权限
+
 - [41-Linux命令-chmod-用户权限](01_Notes/41-Linux命令-chmod-用户权限.md)（附纸质笔记 + 终端实操）<br>
   *（root/su/sudo、用户与组、getent、ls -l、4/2/1、chmod、751；身份排查四件套 whoami/id/getent/sudo -l、sudo/wheel/adm）*
 - [44-Linux命令-chown-chgrp](01_Notes/44-Linux命令-chown-chgrp.md)（附纸质笔记 + 终端实操）<br>
   *（chown 语法与 -R/-v/-c/--reference/-h；chgrp 只改属组；ls -l 第三列属主、第四列属组；含纸质原稿与前后对比截图）*
 - [45-Linux危险操作沙盒实操](01_Notes/45-Linux危险操作沙盒实操.md)（附实机截图）<br>
   *（chmod 000/644、chmod -R 000 锁目录与恢复、rm -rf、find -print 后 -delete、mv 覆盖；只在 ~/practice 沙盒）*
+
+#### ⚙️ 服务与系统监控
+
 - [46-Linux命令-apt-yum-systemctl](01_Notes/46-Linux命令-apt-yum-systemctl.md)（附纸质笔记 + 终端实操）<br>
   *（yum/apt 安装、卸载、搜索、依赖；systemctl start/stop/status/enable/disable；常用服务名；含 apt update 实机输出）*
-- [47-Linux命令-终端快捷键-history](01_Notes/47-Linux命令-终端快捷键-history.md)（附纸质笔记）<br>
-  *（Ctrl+C/D/Z/L、Ctrl+A/E/←→/W/U/K；history、!前缀、Ctrl+R；历史中的密码风险）*
-- [48-Linux命令-ping-wget-curl](01_Notes/48-Linux命令-ping-wget-curl.md)（附纸质笔记 + 终端实操）<br>
-  *（ping -c、wget -b、curl -I/-i/-v/-L/-H/-o、选项合并；curl -v 不是抓包；含 ping/wget/curl -v 实机输出）*
-- [49-Linux命令-端口与nmap-netstat](01_Notes/49-Linux命令-端口与nmap-netstat.md)（附纸质笔记 + 终端实操）<br>
-  *（物理/虚拟端口；nmap 扫端口；netstat/ss 看本机占用）*
 - [50-Linux命令-进程管理-ps-kill](01_Notes/50-Linux命令-进程管理-ps-kill.md)（附纸质笔记 + 终端实操）<br>
   *（进程/PID；ps -ef 字段；kill TERM/-9）*
 - [51-Linux命令-主机状态监控-top-df-iostat-sar](01_Notes/51-Linux命令-主机状态监控-top-df-iostat-sar.md)（附纸质笔记 + 终端实操）<br>
   *（top 列与交互键；df -h；iostat -x 的 %util/await；sar -n DEV 的 rx/tx；journalctl 看日志）*
 - [52-Linux服务-nginx基础](01_Notes/52-Linux服务-nginx基础.md)（附纸质笔记 + 终端实操）<br>
   *（Web 服务器/反向代理；apt 安装；systemctl 启停/reload；/etc/nginx 配置；nginx -t；curl -I 验证）*
-- [05-虚拟机网络配置](01_Notes/05-虚拟机网络配置.md)  
-  *（VirtualBox由NAT改桥接网卡，获取双端IP，解决防火墙拦截问题并互ping成功记录，保护User与IP已做脱敏处理）*
 
 ### 🛡️ 四、安全合规与法规
 - [06-网络安全法规与合规笔记](01_Notes/06-网络安全法规与合规笔记.md)（附纸质笔记）  
