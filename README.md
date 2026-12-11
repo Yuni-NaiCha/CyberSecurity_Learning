@@ -104,6 +104,9 @@
 - [47-Linux命令-终端快捷键-history](01_Notes/47-Linux命令-终端快捷键-history.md)（附纸质笔记）<br>
   *（Ctrl+C/D/Z/L、Ctrl+A/E/←→/W/U/K；history、!前缀、Ctrl+R；历史中的密码风险）*
 
+- [55-Linux命令-环境变量-env-export-source](01_Notes/55-Linux命令-环境变量-env-export-source.md)（附纸质笔记 + 终端实操）<br>
+  *（Key-Value、env、PATH、$ 与 ${}、export、~/.bashrc、/etc/profile、source）*
+
 #### 📄 文件与文本
 
 - [37-Linux命令-文件操作-mkdir-touch-cp-mv-rm](01_Notes/37-Linux命令-文件操作-mkdir-touch-cp-mv-rm.md)（附纸质笔记 + 终端练习记录）<br>
@@ -114,6 +117,12 @@
   *（echo、反引号、> 覆盖/>> 追加、tail -f/-num）*
 - [40-Linux命令-vim](01_Notes/40-Linux命令-vim.md)（附纸质笔记 + 终端实操）<br>
   *（vi/vim、三种模式、i/Esc/:wq、dd/yy/p/u、搜索）*
+
+- [56-Linux命令-文件上传下载-scp-sftp-rz-sz](01_Notes/56-Linux命令-文件上传下载-scp-sftp-rz-sz.md)（附纸质笔记）<br>
+  *（本地↔远程、SSH/SFTP 22、scp -r、sftp put/get、rz/sz、ZMODEM 限制）*
+
+- [57-Linux命令-压缩与解压-tar-zip](01_Notes/57-Linux命令-压缩与解压-tar-zip.md)（附纸质笔记 + 终端实操）<br>
+  *（tar -cvf/-zcvf/-xvf/-xzvf/-C；zip -r、unzip -d；-f 必须最后）*
 
 #### 👤 用户与权限
 
