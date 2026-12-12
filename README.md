@@ -118,7 +118,7 @@
 - [40-Linux命令-vim](01_Notes/40-Linux命令-vim.md)（附纸质笔记 + 终端实操）<br>
   *（vi/vim、三种模式、i/Esc/:wq、dd/yy/p/u、搜索）*
 
-- [56-Linux命令-文件上传下载-scp-sftp-rz-sz](01_Notes/56-Linux命令-文件上传下载-scp-sftp-rz-sz.md)（附纸质笔记）<br>
+- [56-Linux命令-文件上传下载-scp-sftp-rz-sz](01_Notes/56-Linux命令-文件上传下载-scp-sftp-rz-sz.md)（附纸质笔记 + 终端实操）<br>
   *（本地↔远程、SSH/SFTP 22、scp -r、sftp put/get、rz/sz、ZMODEM 限制）*
 
 - [57-Linux命令-压缩与解压-tar-zip](01_Notes/57-Linux命令-压缩与解压-tar-zip.md)（附纸质笔记 + 终端实操）<br>

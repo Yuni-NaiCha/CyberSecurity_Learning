@@ -118,11 +118,73 @@ sftp 里 put 上传、get 下载
 传完检查权限，不要放 /tmp
 ```
 
-## 七、纸质原稿
+## 七、终端实操（2026-12-12）
+
+**先在本机装 SSH 服务：**
+
+```bash
+sudo apt install -y openssh-server
+systemctl status ssh --no-pager
+```
+
+**scp 上传（本机 127.0.0.1 模拟远程）：**
+
+```bash
+mkdir -p ~/practice
+echo "fish-test" > ~/practice/scp-test.txt
+scp ~/practice/scp-test.txt user@127.0.0.1:/tmp/
+ls -l /tmp/scp-test.txt
+cat /tmp/scp-test.txt
+```
+
+**结果：**
+
+```
+/tmp/scp-test.txt 存在，内容 fish-test
+```
+
+**sftp put/get：**
+
+```bash
+sftp user@127.0.0.1
+pwd
+lpwd
+put scp-test.txt
+ls
+get scp-test.txt /tmp/sftp-get.txt
+exit
+ls -l /tmp/sftp-get.txt
+cat /tmp/sftp-get.txt
+```
+
+**实际操作中的一个坑：**
+
+```
+put ~/practice/scp-test.txt
+→ stat ~/practice/scp-test.txt: No such file or directory
+```
+
+**原因：sftp 里 `~` 不一定展开；`lpwd` 已在 `/home/user/practice`，直接 `put scp-test.txt` 就成功。**
+
+**结果：**
+
+```
+上传 100% 10 bytes
+下载 100% 10 bytes
+/tmp/sftp-get.txt 内容 fish-test
+```
+
+![scp 上传实操](images/56-scp-practice.png)
+
+![sftp put/get 实操](images/56-sftp-practice.png)
+
+![sftp 下载后验证](images/56-sftp-get.png)
+
+## 八、纸质原稿
 
 ![Linux 文件上传下载纸质笔记](images/56-upload-download.JPG)
 
-## 八、关联
+## 九、关联
 
 - [55-Linux命令-环境变量-env-export-source](55-Linux命令-环境变量-env-export-source.md)
 - [57-Linux命令-压缩与解压-tar-zip](57-Linux命令-压缩与解压-tar-zip.md)
