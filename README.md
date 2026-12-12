@@ -68,6 +68,8 @@
   *（ICMP 差错/询问报文、ping 的 Echo、traceroute 的 TTL 原理；Windows tracert 与 Linux traceroute 差异；Type 8/0 抓包核对）*
 - [42-DHCP、NAT/VPN 与网关路由](01_Notes/42-DHCP、NAT-VPN与网关路由.md)（附纸质笔记）<br>
   *（DHCP：DORA、租约 50%/87.5%/到期、67/68、Rogue DHCP 与 Snooping；NAT：私有地址三段、SNAT/DNAT/PAT、不加密；VPN：加密隧道、身份认证、远程接入/站点到站点；网关、路由表、最长前缀匹配、直连/间接路由；含纸质原稿）*
+- [58-IPv6 地址与 NDP](01_Notes/58-IPv6地址与NDP.md)（附纸质笔记 + 终端实操）<br>
+  *（128 位/8 组、前导 0 与 `::` 压缩、/64 前缀、`::1`/`fe80::/10`/`2000::/3`/`fc00::/7`/`ff00::/8`；NDP 的 NS/NA、RS/RA、SLAAC、DHCPv6、DAD；`ip -6 addr/route/neigh` 真机看邻居 MAC 与 REACHABLE/STALE）*
 
 #### 🔌 网络接口层（数据链路层 + 物理层）
 - [09-集线器与交换机的原理及自学习流程笔记](01_Notes/09-集线器与交换机的原理及自学习流程笔记.md)（附纸质笔记）  
