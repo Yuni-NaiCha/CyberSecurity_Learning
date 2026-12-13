@@ -12,10 +12,10 @@
 
 | 项 | 值 |
 |---|---|
-| UID | Yuni-NaiCha（邮箱省略） |
+| UID | 测试账号（已隐去） |
 | 算法 | EdDSA |
 | 有效期 | 2026-11-15 — 2029-11-15 |
-| 密钥 ID | 23FD 5B67 01D0 5E34 |
+| 密钥 ID | 已隐去 |
 
 ### ② 签名
 
@@ -29,7 +29,7 @@ gpg --detach-sign test.txt
 ```
 gpg: Signature made 11/29/26 20:46:32
 gpg:                using EdDSA key
-                     A609970CC15270EE3B2DA81223FD5B6701D05E34
+                     （真实密钥 ID 已隐去）
 （原输出是一行，这里为排版换行）
 ```
 
@@ -40,7 +40,7 @@ gpg --verify test.txt.sig test.txt
 ```
 
 ```
-gpg: Good signature from "Yuni-NaiCha ..." [ultimate]
+gpg: Good signature from "测试账号 ..." [ultimate]
 ```
 
 ### ④ 改一个字符再验
@@ -51,7 +51,7 @@ gpg --verify test.txt.sig test.txt
 ```
 
 ```
-gpg: BAD signature from "Yuni-NaiCha ..." [ultimate]
+gpg: BAD signature from "测试账号 ..." [ultimate]
 ```
 
 **内容只多了一个感叹号，签名就从 Good 变成 BAD。**
@@ -132,3 +132,5 @@ gpg --import pub.asc
 ## 十二、关联
 
 - [27-哈希与密码存储](27-哈希与密码存储.md)
+
+> 本页只展示临时测试密钥与 Good/BAD 输出；不含个人私钥、邮箱或真实密钥 ID。
