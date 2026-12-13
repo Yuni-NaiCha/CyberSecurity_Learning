@@ -56,6 +56,10 @@ gpg: BAD signature from "Yuni-NaiCha ..." [ultimate]
 
 **内容只多了一个感叹号，签名就从 Good 变成 BAD。**
 
+![GPG 签名/验签终端演示（测试密钥，非个人密钥）](images/29-gpg-demo.png)
+
+**截图说明：用临时测试密钥跑 `--detach-sign` / `--verify`；不是个人密钥，UID 与密钥都是测试值。**
+
 ## 三、这几种输出分别说明什么
 
 | 输出 | 含义 |
