@@ -64,5 +64,5 @@ history | grep ssh
 
 ## 六、关联
 
-- [46-Linux软件安装与systemctl](46-Linux软件安装与systemctl.md)
-- [48-Linux网络请求与下载](48-Linux网络请求与下载.md)
+- [46-Linux软件安装与systemctl](46-Linux命令-apt-yum-systemctl.md)
+- [48-Linux网络请求与下载](48-Linux命令-ping-wget-curl.md)

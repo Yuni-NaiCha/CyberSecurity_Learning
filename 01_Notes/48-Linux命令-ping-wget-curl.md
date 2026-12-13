@@ -132,5 +132,3 @@ Connection state changed (HTTP/2 confirmed)
 ## 六、关联
 
 - [04-Linux网络命令实操](04-Linux网络命令实操.md)
-- [13-Wireshark双端DNS抓包实操](13-Wireshark双端DNS抓包实操.md)
-- [47-Linux终端快捷键与history](47-Linux终端快捷键与history.md)

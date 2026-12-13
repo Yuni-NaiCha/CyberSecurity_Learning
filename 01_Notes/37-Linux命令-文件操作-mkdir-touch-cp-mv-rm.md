@@ -242,4 +242,3 @@ ls
 - [33-Linux目录结构](33-Linux目录结构.md)
 - [34-Linux命令基础](34-Linux命令基础-ls-cd-pwd.md)
 - [35-Linux基础命令实操](35-Linux命令实操-pwd-ls-cd.md)
-- [04-Linux网络命令实操](04-Linux网络命令实操.md)

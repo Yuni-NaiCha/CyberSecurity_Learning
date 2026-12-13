@@ -153,4 +153,4 @@ grep ':22 ' 的末尾空格很重要
 ## 七、关联
 
 - [48-Linux命令-ping-wget-curl](48-Linux命令-ping-wget-curl.md)
-- [50-Linux命令-进程管理-ps-kill-top](50-Linux命令-进程管理-ps-kill-top.md)
+- [50-Linux命令-进程管理-ps-kill-top](50-Linux命令-进程管理-ps-kill.md)

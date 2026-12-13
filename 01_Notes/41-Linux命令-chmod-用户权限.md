@@ -307,6 +307,4 @@ adm:x:4:syslog,user
 
 ## 九、关联
 
-- [40-Linux命令-vim](40-Linux命令-vim.md)
-- [39-Linux命令-echo-tail-重定向](39-Linux命令-echo-tail-重定向.md)
 - [37-Linux命令进阶-mkdir-touch-cp-mv-rm](37-Linux命令-文件操作-mkdir-touch-cp-mv-rm.md)

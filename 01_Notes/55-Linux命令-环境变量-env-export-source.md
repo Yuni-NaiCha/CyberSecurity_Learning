@@ -152,5 +152,4 @@ helloABC
 
 ## 十、关联
 
-- [47-Linux命令-终端快捷键-history](47-Linux命令-终端快捷键-history.md)
 - [56-Linux命令-文件上传下载-scp-sftp-rz-sz](56-Linux命令-文件上传下载-scp-sftp-rz-sz.md)

@@ -71,7 +71,6 @@ mount | grep /dev
 
 - [32-Linux基础与虚拟机](32-Linux基础与虚拟机.md)
 - [34-Linux命令基础](34-Linux命令基础-ls-cd-pwd.md)
-- [04-Linux网络命令实操](04-Linux网络命令实操.md)
 
 ## 八、操作记录
 

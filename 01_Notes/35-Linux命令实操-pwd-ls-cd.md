@@ -55,4 +55,3 @@ pwd          # /
 
 - [33-Linux目录结构](33-Linux目录结构.md)
 - [34-Linux命令基础](34-Linux命令基础-ls-cd-pwd.md)
-- [04-Linux网络命令实操](04-Linux网络命令实操.md)
